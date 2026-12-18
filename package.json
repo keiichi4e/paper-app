@@ -12,6 +12,6 @@
   "license": "ISC",
   "devDependencies": {
     "electron": "^42.11.16",
-    "electron-packager": "^17.1.2"
+    "@electron/packager": "^20.3.1"
   }
 }
